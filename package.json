@@ -1,0 +1,19 @@
+{
+  "name": "photo-sharing-lab2-final",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "start": "npm run start --workspace=client",
+    "server": "npm run start --workspace=server",
+    "server:dev": "npm run dev --workspace=server",
+    "load-db": "npm run load-db --workspace=server",
+    "build": "npm run build --workspace=client"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
