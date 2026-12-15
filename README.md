@@ -1,6 +1,6 @@
-# Photo Sharing App — Lab 2 + Final Project
+# Photo Sharing App
 
-Project React + Express + MongoDB hoàn thiện từ bài Lab 2. Frontend gọi REST API; backend sử dụng Mongoose để truy vấn MongoDB. Ứng dụng chạy local, không bắt buộc dùng MongoDB Atlas.
+Project React + Express + MongoDB. Frontend gọi REST API; backend sử dụng Mongoose để truy vấn MongoDB. Ứng dụng chạy local.
 
 ## 1. Công nghệ và cấu trúc
 
@@ -191,9 +191,3 @@ Có thể kiểm tra frontend production build bằng:
 npm run build
 ```
 
-## 9. Lưu ý an toàn và dữ liệu
-
-- Không đưa `server/.env` lên Git hoặc chia sẻ thông tin bí mật trong connection string.
-- File `server/.env` chứa thông tin kết nối Atlas trong bản gốc đã được loại bỏ; ứng dụng dùng URI MongoDB local mặc định nếu chưa tạo file `.env`.
-- Session sử dụng MemoryStore mặc định của express-session, phù hợp chạy bài tập trên local; không dùng cấu hình này cho hệ thống production nhiều instance.
-- Ảnh tải lên nằm trong `server/images`; sao lưu thư mục này cùng database nếu muốn giữ ảnh người dùng.
